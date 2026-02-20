@@ -1,0 +1,27 @@
+ .box{
+    height: 100vh;
+    width:100vw;
+}
+img{
+    width:150vw;
+    height: auto;
+ } 
+body {
+   
+    background-image: url("file_000000004b487208ba4fe8bb7bb5cef2 (1).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    justify-content: center;
+    align-items: center;
+}
+label{
+    color:white;
+}
+h1{
+    color:white;
+}
+::placeholder{
+    color:brown;
+}

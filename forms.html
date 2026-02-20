@@ -1,0 +1,131 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+    <div class="box">
+       
+    <form>
+        <center>
+            <h1>Registration Form</h1>
+
+    <label for="First Name">First Name:</label>
+    <input type="text"
+    id="First Name"
+    name="Firstname"
+    placeholder="Enter First name"
+    minlength="8"
+    maxlength="20"
+    required/>
+
+    <br/><br/>
+        
+        <label for="lastname">Enter Last Name: </label>
+        <input type="text"
+        minlength="5"
+        maxlength="10"
+        id="lastname"
+        name="lastname"
+        required
+        placeholder=" Enter Last Name"/>
+        
+
+
+        <br/><br/>
+        <label for="email" >Email:</label>
+        <input type="email"
+        id="email"
+        name="email"
+        placeholder="enter email address"
+        required/>
+        
+        <br/><br/>
+        <label for="password">password:</label>
+        <input type="password"
+        id="password"
+        name="password"
+        required/>
+
+        <br/><br/>
+        <label for="Gender">Gender:</label>
+        <label for="male">Male</label>
+        <input type="radio"
+        name="Gender"
+        value="male"
+        id="male"/>
+        <label for="Female">Female</label>
+        <input type="radio"
+        id="Female"
+        name="Gender"
+        value="Female"/>
+        <label for="others">others</label>
+        <input type="radio"
+        id="others"
+        name="gender"
+        value="others"
+        />
+        <br/><br/>
+        <label for="age">Age:</label>
+
+        <input type="number"
+        min="1"
+    max="100"
+    required
+    id="age"
+    name="age"
+    />
+<br><br/>
+    <label for="preferences">preferences:</label>
+    <label for="Acryclic painting">Acryclic painting</label>
+    <input type="checkbox"
+    id="checkbox"
+    name="preferences"
+    value="Acryclic painting"
+    />
+
+    <label for="Oil painting">Oil painting </label>
+    <input type="checkbox"
+    id="oil painting"
+    name="preferences"
+    value="oil painting"/>
+
+    <label for="Water color painting">Water color painting</label>
+    <input type="checkbox"
+    id="water color painting"
+    name="preferences"
+    value="water color painting">
+<br/><br/>
+    <label for="occupation">occupation:</label>
+    <select name="occupation" id="occupation">
+        
+        <option value="student">Student</option>
+        <option value="employee">Employee</option>
+        <option value="business">business</option>
+        <option value="hr">hr</option>
+    </select>
+<br/><br/>
+<label for="bio">Bio:</label>
+<textarea
+id="bio"
+name="bio"
+placeholder="share few lines about you"
+rols="8"
+cols="20" ></textarea>
+    
+
+
+        <br/><br/>
+        <input type="submit" value="submit">
+        <input type="reset"value="reset">
+
+        </center>
+
+
+    </form>
+  
+    </div> 
+</body>
+</html>
